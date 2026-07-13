@@ -1,0 +1,6 @@
+{
+  "name": "APEXcraft Design",
+  "description": "Website institucional e portfólio da APEXcraft Design, especializada em comunicação visual, design e cortes de precisão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
